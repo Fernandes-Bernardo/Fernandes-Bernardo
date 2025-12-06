@@ -34,16 +34,12 @@
 <table align="center">
   <tr>
     <td>
-      <img 
-        height="180em"
-        src="https://github-readme-stats.vercel.app/api?username=Fernandes-Bernardo&show_icons=true&theme=tokyonight&hide_border=true&title_color=d765d0&icon_color=d765d0"
-      />
-    </td>
-    <td>
-      <img 
-        height="180em"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fernandes-Bernardo&theme=tokyonight&layout=donut&hide=css,html,scss,json&count_private=true&size_weight=0.5&count_weight=0.5"
-      />
+      <div width="600px" align="center">
+        <img 
+          height="180em"
+          src="https://github-readme-stats-sand-mu-14.vercel.app/api/top-langs/?username=Fernandes-Bernardo&theme=tokyonight&layout=donut&hide=css,HTML,ShaderLab,HLSL,scss,json,tml,yacc,C,hack,CMake,Batchfile,Swift,ASP,ASP.NET,dockerfile,objective-c&size_weight=0.5&count_weight=0.5&exclude_repo=R"
+        />
+      </div>
     </td>
   </tr>
 </table>
