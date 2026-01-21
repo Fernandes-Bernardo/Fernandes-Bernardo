@@ -1,5 +1,5 @@
 # 💫 About Me:
-Training and developing robotics software for WorldSkills Mobile Robotics #23,<br> focusing on backend logic, robot control and precision.<br><br> Also working as a robotics programmer for the SESI SENAI MinerSkills team #10019,<br> developing software for competitive robots.
+Training and developing robotics software for WorldSkills Autonomous Mobile Robotics #23,<br> focusing on backend logic, robot control and precision.<br><br> Also working as a robotics programmer for the SESI SENAI MinerSkills team #10019,<br> developing software for competitive robots.
 
 
 ## 🌐 Socials:
