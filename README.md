@@ -1,49 +1,13 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=761CD0&height=120&section=header"/>
+# 💫 About Me:
+Training and developing robotics software for WorldSkills Mobile Robotics #23,<br> focusing on backend logic, robot control and precision.<br><br> Also working as a robotics programmer for the SESI SENAI MinerSkills team #10019,<br> developing software for competitive robots.
 
-<div align="center">
 
-### Backend Developer  
-### Programmer at SESI SENAI MinerSkills Robotics Team **#10019**
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bernardofpdev@gmail.com) 
 
----
-
-### 🌟 Welcome to my GitHub 🌟
-
-</div>
-
-## 📮 Reach me
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bernardofpdev@gmail.com)
-
-</div>
-
----
-
-## 👾 My Tech Stack
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=java,spring,postgres,javascript,git,github&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
-## 📊 GitHub Overview
-
-<table align="center">
-  <tr>
-    <td>
-      <div width="600px" align="center">
-        <img 
-          height="180em"
-          src="https://github-readme-stats-sand-mu-14.vercel.app/api/top-langs/?username=Fernandes-Bernardo&theme=tokyonight&layout=donut&hide=css,HTML,ShaderLab,HLSL,scss,json,tml,yacc,C,hack,CMake,Batchfile,Swift,ASP,ASP.NET,dockerfile,objective-c&size_weight=0.5&count_weight=0.5&exclude_repo=R"
-        />
-      </div>
-    </td>
-  </tr>
-</table>
-
----
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=761CD0&height=120&section=footer"/>
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Fernandes-Bernardo&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Fernandes-Bernardo&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fernandes-Bernardo&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
