@@ -1,20 +1,53 @@
-# 💫 About Me:
-Training and developing robotics software for WorldSkills Autonomous Mobile Robotics #23,<br> focusing on backend logic, robot control and precision.<br><br> Also working as a robotics programmer for the SESI SENAI MinerSkills team #10019,<br> developing software for competitive robots.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Bernardo Fernandes — robotics software and Java backend. WorldSkills Autonomous Mobile Robotics, Skill #23. SESI SENAI MinerSkills, FRC team #10019. Animation: a delivery robot leaves its dock, picks up a part, delivers it and docks again while its LiDAR maps the field.">
+</picture>
 
+## About
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bernardofpdev@gmail.com) 
+I train for **WorldSkills Autonomous Mobile Robotics, Skill #23**, writing the software behind the robot: backend logic, motion control and precision.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fernandes-Bernardo&theme=github_dark" />
-</p>
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Fernandes-Bernardo&theme=github_dark" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fernandes-Bernardo&theme=github_dark" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Fernandes-Bernardo&theme=dark&hide_border=false" />
-</p>
+I also program competition robots for **SESI SENAI MinerSkills**, FRC team #10019. Away from the robots, I build Java backends with Spring and PostgreSQL.
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Tech stack. Robotics: ROS 2. Backend: Java, Spring, PostgreSQL. .NET: C#, .NET. Tools: Git, GitHub.">
+</picture>
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Rebuilt 2026](https://github.com/MinersSkills/Rebuilt_2026)
+
+Robot code for Peter Lund, MinerSkills' robot for the 2026 FRC season: command-based WPILib, swerve drive, a shooter subsystem and a PID routine that holds the robot level.
+
+Java · WPILib · Swerve drive
+
+</td>
+<td width="50%" valign="top">
+
+### [TSEA-Project](https://github.com/Fernandes-Bernardo/TSEA-Project)
+
+Tool and consumable management for industrial workshops: badge sign-in by barcode, ESP32 servo automation over MQTT and a Python analytics dashboard.
+
+Spring Boot · React · ESP32 · MQTT · Python
+
+</td>
+</tr>
+</table>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="GitHub activity for the last year: contributions, active days, longest streak, public repositories and languages.">
+</picture>
+
+## Contact
+
+[bernardofpdev@gmail.com](mailto:bernardofpdev@gmail.com)
