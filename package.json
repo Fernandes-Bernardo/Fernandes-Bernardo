@@ -1,0 +1,13 @@
+{
+  "name": "fernandes-bernardo-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "stats": "node scripts/stats.mjs",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

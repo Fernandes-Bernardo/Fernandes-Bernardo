@@ -1,0 +1,4 @@
+# local previews and tooling
+preview/
+.claude/
+node_modules/
