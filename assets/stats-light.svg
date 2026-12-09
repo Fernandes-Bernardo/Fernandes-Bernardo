@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="396" viewBox="0 0 1200 396" role="img" aria-label="GitHub activity: 1,094 contributions, last year, 140 active days, last year, 7 days longest streak, 9 public repos · 6 stars. Languages: Java 48%, TypeScript 17%, JavaScript 13%, Python 8%, Other 13%.">
-<title>GitHub activity: 1,094 contributions, last year, 140 active days, last year, 7 days longest streak, 9 public repos · 6 stars. Languages: Java 48%, TypeScript 17%, JavaScript 13%, Python 8%, Other 13%.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="396" viewBox="0 0 1200 396" role="img" aria-label="GitHub activity: 1,107 contributions, last year, 141 active days, last year, 7 days longest streak, 9 public repos · 6 stars. Languages: Java 42%, JavaScript 23%, TypeScript 15%, Python 7%, Other 11%.">
+<title>GitHub activity: 1,107 contributions, last year, 141 active days, last year, 7 days longest streak, 9 public repos · 6 stars. Languages: Java 42%, JavaScript 23%, TypeScript 15%, Python 7%, Other 11%.</title>
 <style>
   text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #131a22; }
   .muted { fill: #56616e; }
@@ -9,9 +9,9 @@
   @media (prefers-reduced-motion: reduce) { .move { display: none; } .still { display: inline; } }
 </style>
 <rect width="1200" height="396" fill="#eef1f4"/>
-<text x="56" y="96" font-size="56" font-weight="600" letter-spacing="-1" class="num">1,094</text>
+<text x="56" y="96" font-size="56" font-weight="600" letter-spacing="-1" class="num">1,107</text>
 <text x="58" y="132" font-size="20" class="muted">contributions, last year</text>
-<text x="332" y="96" font-size="56" font-weight="600" letter-spacing="-1" class="num">140</text>
+<text x="332" y="96" font-size="56" font-weight="600" letter-spacing="-1" class="num">141</text>
 <text x="334" y="132" font-size="20" class="muted">active days, last year</text>
 <text x="608" y="96" font-size="56" font-weight="600" letter-spacing="-1" class="num">7 days</text>
 <text x="610" y="132" font-size="20" class="muted">longest streak</text>
@@ -68,23 +68,23 @@
 <rect x="1064.0" y="202.5" width="17.0" height="53.5" fill="#b4bec9"/>
 <rect x="1085.0" y="243.1" width="17.0" height="12.9" fill="#b4bec9"/>
 <rect x="1106.0" y="235.0" width="17.0" height="21.0" fill="#b4bec9"/>
-<rect x="1127.0" y="253.0" width="17.0" height="3.0" fill="#a85a00"/>
+<rect x="1127.0" y="247.2" width="17.0" height="8.8" fill="#a85a00"/>
 <text x="56" y="286" font-size="18" class="muted">52 weeks ago</text>
 <text x="1144" y="286" font-size="18" class="muted" text-anchor="end">this week</text>
-<rect x="56.0" y="316" width="520.3" height="12" fill="#131a22"/>
-<rect x="579.3" y="316" width="187.1" height="12" fill="#56616e"/>
-<rect x="769.4" y="316" width="139.8" height="12" fill="#b4bec9"/>
-<rect x="912.2" y="316" width="89.2" height="12" fill="#d2d9e1"/>
-<rect x="1004.4" y="316" width="136.6" height="12" fill="#e1e6ec"/>
+<rect x="56.0" y="316" width="459.1" height="12" fill="#131a22"/>
+<rect x="518.1" y="316" width="250.4" height="12" fill="#56616e"/>
+<rect x="771.5" y="316" width="164.9" height="12" fill="#b4bec9"/>
+<rect x="939.4" y="316" width="78.4" height="12" fill="#d2d9e1"/>
+<rect x="1020.8" y="316" width="120.2" height="12" fill="#e1e6ec"/>
 <rect x="56" y="350" width="14" height="14" fill="#131a22"/>
-<text x="78" y="363" font-size="20">Java 48%</text>
+<text x="78" y="363" font-size="20">Java 42%</text>
 <rect x="192.8" y="350" width="14" height="14" fill="#56616e"/>
-<text x="214.8" y="363" font-size="20">TypeScript 17%</text>
+<text x="214.8" y="363" font-size="20">JavaScript 23%</text>
 <rect x="393.20000000000005" y="350" width="14" height="14" fill="#b4bec9"/>
-<text x="415.20000000000005" y="363" font-size="20">JavaScript 13%</text>
+<text x="415.20000000000005" y="363" font-size="20">TypeScript 15%</text>
 <rect x="593.6" y="350" width="14" height="14" fill="#d2d9e1"/>
-<text x="615.6" y="363" font-size="20">Python 8%</text>
+<text x="615.6" y="363" font-size="20">Python 7%</text>
 <rect x="741" y="350" width="14" height="14" fill="#e1e6ec"/>
-<text x="763" y="363" font-size="20">Other 13%</text>
+<text x="763" y="363" font-size="20">Other 11%</text>
 <text x="1144" y="363" font-size="18" class="muted" text-anchor="end">updated 9 Dec 2026</text>
 </svg>
